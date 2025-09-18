@@ -1,0 +1,4 @@
+Environment configuration created! 
+Please update your .env file with your Supabase credentials:
+SUPABASE_URL=your_supabase_project_url_here
+SUPABASE_SERVICE_ROLE_KEY=your_supabase_service_role_key_here

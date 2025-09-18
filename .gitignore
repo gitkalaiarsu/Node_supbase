@@ -1,0 +1,35 @@
+# Node.js dependencies
+node_modules/
+
+# Logs
+*.log
+logs/
+
+# Environment variables
+.env
+
+# Build output
+/build/
+dist/
+
+# IDEs and Editors
+.vscode/
+.idea/
+
+# OS specific files
+.DS_Store     # macOS
+Thumbs.db      # Windows
+
+# npm or Yarn debug logs
+npm-debug.log*
+yarn-error.log*
+
+# Compiled code
+/lib/
+
+# Temporary files
+tmp/
+*.swp
+
+# Test coverage reports
+coverage/
